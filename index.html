@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOPdesk in HHs-stijl</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+ /* Installatiepagina voor de UserStyles hhs-(klassiek-)dark/light.user.css (alpha.446, light alpha.449, oude huisstijl alpha.457). Kleuren: dark-modeset van de nieuwe huisstijl. */
+ :root{--bg:#0B100D;--kaart:#121A15;--vlak:#19241E;--tekst:#FCFFFC;--zacht:#A9B9AF;--groen:#1FBB6E;--groen-licht:#5FD99A;--op-groen:#001E0A;--lijn:rgba(252,255,252,.12)}
+ *{box-sizing:border-box}
+ body{margin:0;background:var(--bg);color:var(--tekst);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+ main{max-width:760px;margin:0 auto;padding:48px 16px 64px}
+ h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:0 0 8px}
+ h2{font-size:18px;margin:0 0 6px}
+ p{margin:0 0 12px;color:var(--zacht)}
+ p b,li b{color:var(--tekst)}
+ a{color:var(--groen-licht)}
+ .kaart{background:var(--kaart);border:1px solid var(--lijn);border-radius:16px;padding:20px;margin:16px 0}
+ .stap{display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start}
+ .nr{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--groen);color:var(--op-groen);font-weight:700}
+ .knop{display:inline-flex;align-items:center;gap:10px;margin-top:6px;padding:12px 18px;border-radius:999px;background:var(--groen);color:var(--op-groen);font-weight:700;text-decoration:none}
+ .knop:hover{background:var(--groen-licht)}
+ .knop.licht{background:#FCFFFC;color:#001E0A}
+ .knop.licht:hover{background:#F0F7F2}
+ .knoppen{display:flex;flex-wrap:wrap;gap:10px}
+ .knop.klassiek{background:#9EA700;color:#15232E}
+ .knop.klassiek:hover{background:#D5DD8F}
+ .knop.klassiek-licht{background:#F1F4F5;color:#223343}
+ .knop.klassiek-licht:hover{background:#FFFFFF}
+ h3{font-size:14px;margin:16px 0 6px;color:var(--zacht);font-weight:600}
+ .knop:focus-visible{outline:2px solid var(--groen-licht);outline-offset:3px}
+ .knop svg{width:20px;height:20px}
+ .browsers{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+ .browsers a{padding:7px 12px;border-radius:999px;background:var(--vlak);border:1px solid var(--lijn);color:var(--tekst);text-decoration:none;font-size:14px}
+ .browsers a:hover{border-color:var(--groen)}
+ .staal{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+ .staal span{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:10px;background:var(--vlak);font-size:13px;color:var(--zacht)}
+ .staal i{width:16px;height:16px;border-radius:5px;border:1px solid var(--lijn)}
+ ul{margin:0;padding-left:20px;color:var(--zacht)}
+ li{margin:4px 0}
+ small{color:var(--zacht)}
+</style>
+</head>
+<body>
+<main>
+ <h1>TOPdesk in HHs-stijl</h1>
+ <p>TOPdesk in de kleuren van de HHs-huisstijl, nieuw of oud, donker of licht: HHs-groen bij selectie, een rustige groene waas bij mouseover en subtiele lijnen. Het werkt alleen in jouw eigen browser en verandert niets aan TOPdesk zelf.</p>
+
+ <div class="staal" aria-label="Kleuren donker">
+  <span><i style="background:#0B100D"></i>Achtergrond</span>
+  <span><i style="background:#121A15"></i>Vlakken</span>
+  <span><i style="background:#1FBB6E"></i>HHs-groen</span>
+  <span><i style="background:#5FD99A"></i>Lichtgroen</span>
+  <span><i style="background:#F0585B"></i>Fout</span>
+ </div>
+
+ <div class="kaart stap">
+  <span class="nr">1</span>
+  <div>
+   <h2>Installeer de extensie Stylus</h2>
+   <p>Eenmalig. Stylus is een gratis extensie die eigen kleuren op websites zet.</p>
+   <div class="browsers">
+    <a href="https://addons.mozilla.org/firefox/addon/styl-us/" target="_blank" rel="noopener noreferrer">Firefox</a>
+    <a href="https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne" target="_blank" rel="noopener noreferrer">Chrome</a>
+    <a href="https://microsoftedge.microsoft.com/addons/detail/stylus/apjhpoanohdkilgpbdofhfmjdhhaagcp" target="_blank" rel="noopener noreferrer">Edge</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="kaart stap">
+  <span class="nr">2</span>
+  <div>
+   <h2>Kies een stijl</h2>
+   <p>Klik op een knop. Stylus opent een venster met de stijl; klik daar op <b>Installeren</b>. Open of ververs daarna TOPdesk.</p>
+   <div class="knoppen">
+    <a class="knop" href="hhs-dark.user.css"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>HHs Dark installeren</a>
+    <a class="knop licht" href="hhs-light.user.css"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>HHs Light installeren</a>
+   </div>
+   <h3>Oude huisstijl (olijfgroen en blauwgrijs)</h3>
+   <div class="knoppen">
+    <a class="knop klassiek" href="hhs-klassiek-dark.user.css"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>HHs Klassiek Dark installeren</a>
+    <a class="knop klassiek-licht" href="hhs-klassiek-light.user.css"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>HHs Klassiek Light installeren</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="kaart">
+  <h2>Goed om te weten</h2>
+  <ul>
+   <li>Gebruik maar één TOPdesk-stijl tegelijk. Wissel je van stijl, of gebruik je ook nog een ander thema (bijvoorbeeld <b>Cobalt Blue</b>), zet de andere dan uit in Stylus.</li>
+   <li>Updates komen vanzelf: Stylus kijkt af en toe op dit adres of er een nieuwe versie is.</li>
+   <li>Kleuren zelf aanpassen kan in Stylus via het tandwiel naast de stijl (bijvoorbeeld <b>Lijnen en randen</b> iets lichter of donkerder).</li>
+   <li>Ergens toch nog een witte balk of een onleesbaar stuk? Geef het door aan de Frontoffice, met een screenshot.</li>
+  </ul>
+ </div>
+
+ <p><small>Gebaseerd op <a href="https://github.com/TOPdesk/operator-recoloring" target="_blank" rel="noopener noreferrer">TOPdesk Operator Recoloring</a> (MIT-licentie, <a href="https://github.com/ArNz8o8/topdesk-hhs-stijl/blob/main/LICENSE">licentietekst</a>). Gemaakt door Frontoffice FZ&amp;IT. <a href="https://github.com/ArNz8o8/topdesk-hhs-stijl">Broncode op GitHub</a>.</small></p>
+</main>
+</body>
+</html>
